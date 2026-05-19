@@ -1,0 +1,41 @@
+swarmkit baseline | agents=['planner', 'researcher', 'writer'] max_rounds=8
+task: Write a 200-word explainer on retrieval-augmented generation for non-technical readers.
+------------------------------------------------------------------------
+[r0][orchestrator]
+Write a 200-word explainer on retrieval-augmented generation for non-technical readers.
+
+[r1][planner]
+PLAN:
+1. Define Retrieval-Augmented Generation (RAG) in simple, everyday language, avoiding technical terms.
+2. Use an analogy (e.g., a librarian) to explain the two-part process of retrieving information and then generating a response.
+3. List the key benefits for a non-technical reader in clear, practical terms (e.g., more accurate, up-to-date answers).
+4. Mention a common, relatable example of where RAG is used.
+5. Ensure the entire explanation is concise, engaging, and stays within 200 words.
+
+[r1][researcher]
+**Key facts for the writer:**
+
+*   **Definition:** Retrieval-Augmented Generation (RAG) is a technique that enhances AI (like a chatbot) by first retrieving relevant information from a source (e.g., a database or the internet) before generating its answer.
+*   **Simple Analogy:** It’s like asking a question to a helpful librarian. First, the librarian (the retrieval part) finds the best books or articles on the topic. Then, using that information, they write a clear, informed answer for you (the generation part).
+*   **Key Benefits:**
+    *   Provides more accurate and reliable answers.
+    *   Can access current information, making it more up-to-date.
+    *   Reduces the chance of the AI making things up or "hallucinating."
+*   **Relatable Example:** A customer service chatbot that checks the company’s latest product manuals and policies before answering your query is using a form of RAG.
+
+[r1][writer]
+Imagine you're asking a smart chatbot a question. Sometimes, it might give a plausible-sounding but incorrect answer, because it’s only working from memory. Retrieval-Augmented Generation, or RAG, is a clever fix for that.
+
+Think of it like a super-powered librarian. First, the librarian (the AI) doesn't just guess. It quickly searches its trusted library—your company’s documents, a database, or approved websites—for the most relevant books and articles on your topic. Then, using those verified sources, it writes you a clear, accurate answer.
+
+This makes the AI’s responses far more reliable and current. It drastically reduces the chance of the AI making things up, a common problem known as "hallucination."
+
+You’ve likely already encountered RAG in action. That helpful customer service chatbot that instantly pulls the exact, latest policy details from the company knowledge base before replying to you? That’s retrieval-augmented generation working seamlessly behind the scenes to give you a better, more trustworthy answer.
+
+FINAL: Imagine you're asking a smart chatbot a question. Sometimes, it might give a plausible-sounding but incorrect answer, because it’s only working from memory. Retrieval-Augmented Generation, or RAG, is a clever fix for that. Think of it like a super-powered librarian. First, the librarian (the AI) doesn't just guess. It quickly searches its trusted library—your company’s documents, a database, or approved websites—for the most relevant books and articles on your topic. Then, using those verified sources, it writes you a clear, accurate answer. This makes the AI’s responses far more reliable and current. It drastically reduces the chance of the AI making things up, a common problem known as "hallucination." You’ve likely already encountered RAG in action. That helpful customer service chatbot that instantly pulls the exact, latest policy details from the company knowledge base before replying to you? That’s retrieval-augmented generation working seamlessly behind the scenes to give you a better, more trustworthy answer.
+
+------------------------------------------------------------------------
+FINAL ANSWER:
+Imagine you're asking a smart chatbot a question. Sometimes, it might give a plausible-sounding but incorrect answer, because it’s only working from memory. Retrieval-Augmented Generation, or RAG, is a clever fix for that. Think of it like a super-powered librarian. First, the librarian (the AI) doesn't just guess. It quickly searches its trusted library—your company’s documents, a database, or approved websites—for the most relevant books and articles on your topic. Then, using those verified sources, it writes you a clear, accurate answer. This makes the AI’s responses far more reliable and current. It drastically reduces the chance of the AI making things up, a common problem known as "hallucination." You’ve likely already encountered RAG in action. That helpful customer service chatbot that instantly pulls the exact, latest policy details from the company knowledge base before replying to you? That’s retrieval-augmented generation working seamlessly behind the scenes to give you a better, more trustworthy answer.
+------------------------------------------------------------------------
+stats: messages=4 agent_messages=3 elapsed=55.4s success=True

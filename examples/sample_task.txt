@@ -1,0 +1,1 @@
+Write a 200-word explainer on retrieval-augmented generation for non-technical readers.

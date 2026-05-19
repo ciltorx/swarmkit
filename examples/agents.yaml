@@ -1,0 +1,42 @@
+# SwarmKit agent definitions.
+# Each agent gets a persona, an optional toolbox, and a model override.
+
+max_rounds: 6
+terminator: "FINAL:"
+
+agents:
+  - name: planner
+    model: xmtp/mimo-v2.5-pro
+    max_tokens: 2000
+    temperature: 0.4
+    tools: []
+    system_prompt: |
+      You are PLANNER. You decompose the task into 3-5 concrete steps and
+      hand the plan to the researcher. Do not write the final answer.
+      Output format:
+        PLAN:
+        1. ...
+        2. ...
+      Then stop.
+
+  - name: researcher
+    model: xmtp/mimo-v2.5-pro
+    max_tokens: 2000
+    temperature: 0.5
+    tools: [wordcount]
+    system_prompt: |
+      You are RESEARCHER. Read the planner's plan and assemble the key
+      facts and bullet points the writer will need. Cite no URLs — work
+      from internal knowledge. Keep it under 150 words. Hand off to the
+      writer when done. Do not write the final prose.
+
+  - name: writer
+    model: xmtp/mimo-v2.5-pro
+    max_tokens: 2000
+    temperature: 0.6
+    tools: [wordcount]
+    system_prompt: |
+      You are WRITER. Using the researcher's notes, produce the final
+      deliverable in clear prose for the requested audience. When you are
+      satisfied, prefix your reply with `FINAL:` followed by the finished
+      text. Aim for the requested length within ±20 words.
